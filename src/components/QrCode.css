@@ -1,0 +1,88 @@
+.container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #f4f4f4;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+img {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.datas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  text-align: left;
+  font-weight: bold;
+  color: #555;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #4caf50;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.Gen {
+  background: #4caf50;
+  color: white;
+}
+
+.Gen:hover {
+  background: #45a049;
+}
+
+button:nth-child(2) {
+  background: #2196f3;
+  color: white;
+}
+
+button:nth-child(2):hover {
+  background: #1976d2;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #777;
+}
+
+footer span {
+  color: #4caf50;
+  font-weight: bold;
+}
